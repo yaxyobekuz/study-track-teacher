@@ -5,6 +5,7 @@ import { useSearchParams } from "react-router-dom";
 import Card from "@/shared/components/ui/Card";
 import { TabsButtons } from "@/shared/components/ui/tabs/Tabs";
 import ProfileHeader from "../components/ProfileHeader";
+import BirthdayGreetingCard from "@/features/birthday/components/BirthdayGreetingCard";
 import ProfileMainTab from "../components/ProfileMainTab";
 import ProfilePayrollTab from "../components/ProfilePayrollTab";
 import ProfileWorkloadTab from "../components/ProfileWorkloadTab";
@@ -56,6 +57,9 @@ const ProfilePage = () => {
   return (
     <div className="space-y-4">
       <ProfileHeader user={user} />
+
+      {/* Tug'ilgan kun tabrigi — faqat o'sha kuni chiziladi */}
+      <BirthdayGreetingCard />
 
       {/* TabsList o'zi gorizontal scroll qiladi — tor ekranda ham sig'adi */}
       <TabsButtons

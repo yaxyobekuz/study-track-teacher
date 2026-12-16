@@ -24,6 +24,7 @@ import { useTodayHoliday } from "@/features/holidays/queries/holidays.queries";
 
 // Components
 import MySalaryCard from "@/features/salary/components/MySalaryCard";
+import BirthdayGreetingCard from "@/features/birthday/components/BirthdayGreetingCard";
 
 // Utils
 import { getDayOfWeekUZ } from "@/shared/utils/date.utils";
@@ -41,6 +42,9 @@ const Dashboard = () => {
 
   return (
     <div className="space-y-4">
+      {/* Tug'ilgan kun tabrigi — faqat o'sha kuni chiziladi */}
+      <BirthdayGreetingCard />
+
       {/* Holiday Banner */}
       {holidayInfo.isHoliday && (
         <Card className="mb-6 bg-gradient-to-r from-orange-50 to-amber-50 border-orange-200">
